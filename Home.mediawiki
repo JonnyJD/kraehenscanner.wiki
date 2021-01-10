@@ -9,6 +9,9 @@ Die Funktion sollte später von anderen Tools (in Python?) übernommen werden.
 
 Der kskscanner ist in C geschrieben und wird von [http://en.wikipedia.org/wiki/Flex_lexical_analyser Flex] gestützt.
 
+[[http://ksk.jonnyjd.net/arch.png]]
+([http://ksk.jonnyjd.net/arch.dia source])
+
 == kskscanner (Kommandozeile) ==
 
 Ein Programm um gespeicherte RB-Spielseiten auf der Kommandozeile zu analysieren. Dazu wird eine Preisdatei erstellt und gelesen. Es wird an diesem Zweig (branch) wohl wenig Veränderung geben.
