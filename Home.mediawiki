@@ -1,0 +1,20 @@
+= kskscanner =
+
+Der [source:kskscanner kskscanner] ist allgemein ein Programm um Spielseiten zu analysieren.
+Das Kommandozeilentool existierte zuerst und sollte auch noch funktionstüchtig bleiben.
+Der Scanner läuft aber auch als cgi-Version auf dem Server und parst vom ["Krähenauge"] gesendete Dateien.
+Beide Varianten werden noch unterstützt, aber werden stückweise abgelöst.
+Die Kommandozeilenversion wird kaum noch benötigt, da die Integration in den Server mehr Komfort bietet.
+Die Funktion sollte später von anderen Tools (in Python?) übernommen werden.
+
+Der kskscanner ist in C geschrieben und wird von [http://en.wikipedia.org/wiki/Flex_lexical_analyser Flex] gestützt.
+
+== kskscanner (Kommandozeile) ==
+
+Ein Programm um gespeicherte RB-Spielseiten auf der Kommandozeile zu analysieren. Dazu wird eine Preisdatei erstellt und gelesen. Es wird an diesem Zweig (branch) wohl wenig Veränderung geben.
+
+== kskscanner (CGI Script) ==
+
+Ein Serverscript, dass vom ["Krähenauge"] gesendete Spielseiten verarbeitet und dem Client zusammenfassende Informationen zurücksendet. Eine Anbindung an die ["Datenbank"] ist nicht geplant, da solche Funktionen günstiger in den anderen Komponenten des Nestes umzusetzen sind.
+
+Bei der Einbindung des kskscanners in den Server ist zu beachten, dass der kskscanner (ausgeführt vom server-Benutzer) die Dateien `preise` und `_kskscanner_tmpFile` schreiben will. Es ist sinnvoll diese anzulegen und dem entsprechenden Benutzer zu überschreiben.
